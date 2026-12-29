@@ -1,4 +1,4 @@
-# Frontline
+# Raster
 
 ## What it is
 I made this program out of curiosity to answer a question: what are the steps needed to draw a 3D object on a screen if you rely solely on your CPU?

@@ -17,7 +17,7 @@ int main(void) {
         fprintf(stderr, "Error: could not initialize SDL.\n");
         return 1;
     }
-    SDL_Window *window = SDL_CreateWindow("Frontline", SCREEN_WIDTH, SCREEN_HEIGHT, 0);
+    SDL_Window *window = SDL_CreateWindow("Raster", SCREEN_WIDTH, SCREEN_HEIGHT, 0);
     if (!window) {
         fprintf(stderr, "Error: could not create SDL window.\n");
         SDL_Quit();
